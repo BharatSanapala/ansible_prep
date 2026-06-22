@@ -1,0 +1,4 @@
+---
+- name: Download WAR
+  debug:
+    msg: "Downloading WAR from Nexus"

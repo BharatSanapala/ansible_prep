@@ -1,0 +1,7 @@
+---
+- name: Create a file
+  copy:
+    content: "Hello Ansible"
+    dest: /tmp/demo.txt
+
+  notify: Restart Service

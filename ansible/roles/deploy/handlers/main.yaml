@@ -1,0 +1,4 @@
+---
+- name: Restart Service
+  debug:
+    msg: "Handler Executed - Restarting Service"

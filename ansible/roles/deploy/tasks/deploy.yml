@@ -1,0 +1,4 @@
+---
+- name: Deploy WAR
+  debug:
+    msg: "Deploying WAR"
